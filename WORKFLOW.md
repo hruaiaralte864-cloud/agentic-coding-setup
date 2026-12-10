@@ -14,7 +14,7 @@ flowchart TD
     G -- Serious problems --> D
     G -- None left --> H[Second brain]
     F -- No --> H
-    H --> A
+    H -. next build starts smarter .-> B
 ```
 
 Your `CLAUDE.md` already tells the agent to work this way. Use these prompts to start each step, or when it skips one.
